@@ -62,3 +62,4 @@ body .content__entry{font:clamp(19px,1.55vw,23px)/1.58 Georgia,serif}
   .post .ae-spread .content__entry > :is(figure,table,pre,.gallery,.align-wide,.align-full) { clear: both; }
 }
 body .post h1, .ae-copy h1, .ae-row h2, .feed__title { text-wrap: balance; overflow-wrap: anywhere; }
+.ae-rss{margin:0 0 1rem}.ae-rss a{display:inline-flex;align-items:center;gap:.65rem;min-height:44px;padding:0 18px;font:600 12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.09em;border:1px solid #ab3519;color:#ab3519;text-decoration:none}.ae-rss a:hover,.ae-rss a:focus-visible{background:#ab3519;color:#faf6ec}.ae-rss svg{flex:none}
