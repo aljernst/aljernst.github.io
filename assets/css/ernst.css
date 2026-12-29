@@ -63,3 +63,7 @@ body .content__entry{font:clamp(19px,1.55vw,23px)/1.58 Georgia,serif}
 }
 body .post h1, .ae-copy h1, .ae-row h2, .feed__title { text-wrap: balance; overflow-wrap: anywhere; }
 .ae-rss{margin:0 0 1rem}.ae-rss a{display:inline-flex;align-items:center;gap:.65rem;min-height:44px;padding:0 18px;font:600 12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.09em;border:1px solid #ab3519;color:#ab3519;text-decoration:none}.ae-rss a:hover,.ae-rss a:focus-visible{background:#ab3519;color:#faf6ec}.ae-rss svg{flex:none}
+
+.ae-pages{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin-top:2rem;padding-block:1rem;border-block:1px solid #bbb4a7;font:600 clamp(12px,1.3vw,16px)/1.4 Arial,sans-serif;gap:.45rem}
+.ae-pages>*{grid-row:1}.ae-pages span{grid-column:2;color:#62584e;font-weight:400}.ae-pages a{display:flex;align-items:center;min-height:44px;color:#ab3519;text-decoration:none}.ae-pages a:hover{text-decoration:underline}.ae-pages [rel=prev]{grid-column:1;justify-self:start}.ae-pages [rel=next]{grid-column:3;justify-self:end;text-align:right}
+.content__nav-inner>div{min-width:0}.content__nav-link>div{overflow-wrap:anywhere}.content__nav-link span{color:#ab3519;letter-spacing:.07em;text-transform:uppercase;font:bold 12px/1.5 Arial,sans-serif}
