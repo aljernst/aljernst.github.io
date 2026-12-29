@@ -1,0 +1,26 @@
+/* Aljoscha Ernst | Editorial — Publii Custom CSS */
+html:root, body {--page-bg:#faf6ec;--text-color:#201f1b;--headings-color:#201f1b;--logo-color:#201f1b;--nav-link-color:#201f1b;--link-color:#201f1b;--color:#ab3519;--link-color-hover:#ab3519;--body-font:Georgia,serif;--logo-font:Georgia,serif;--heading-font:Georgia,serif;--menu-font:Arial,sans-serif;--page-width:84rem;--entry-width:42rem;--page-margin:5vw;--border-radius:0px;background:#faf6ec;color:#201f1b;color-scheme:light}
+body .logo{font:bold clamp(25px,3.8vw,60px) Georgia,serif;letter-spacing:-.06em}
+body .top{border-bottom:2px solid #201f1b}
+body :is(h1,h2,.feed__title){font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;line-height:1.04}
+body .feed__item{padding:1.45rem 0;border-bottom:1px solid #bbb4a7;margin:0;justify-content:flex-start;text-align:left}
+body .feed__content{max-width:100%;text-align:left;width:100%}
+body .feed__meta{justify-content:flex-start;font:12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+body .feed__title{font-size:clamp(26px,3vw,48px);margin:.35em 0}
+body .feed__content>p{max-width:62ch;margin:.4em 0}
+body .content__entry{font:clamp(19px,1.55vw,23px)/1.58 Georgia,serif}
+
+.ae-cover{display:grid;grid-template-columns:44% 51%;gap:5%;align-items:center;padding-block:clamp(28px,4vw,70px);border-top:1px solid #201f1b;border-bottom:1px solid #201f1b}
+.ae-copy,.ae-row h2{min-width:0;overflow-wrap:anywhere}
+.ae-label,.ae-read{font:600 12px/1.5 Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#a52d15}
+.ae-copy h1{font-size:clamp(34px,4.7vw,80px);letter-spacing:-.05em;line-height:1.02;margin:.33em 0;text-wrap:balance}
+.ae-copy h1 a,.ae-row a{color:inherit;text-decoration:none}
+.ae-copy h1 a:hover,.ae-row a:hover{color:#ab3519}
+.ae-art img{width:100%;height:auto;aspect-ratio:920/706;display:block;object-fit:cover;border-radius:0}
+.ae-deck,.ae-deck p{font:clamp(18px,1.55vw,25px)/1.44 Georgia,serif;margin:0}
+.ae-deck{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.ae-read{display:inline-block;margin-top:1em;padding:.6em 0;border-bottom:1px solid;text-decoration:none;color:#201f1b}
+.ae-row{display:grid;grid-template-columns:18% 1fr 30px;align-items:center;gap:12px;padding:24px 0;border-bottom:1px solid #bbb4a7}
+.ae-row h2{font-size:clamp(26px,3vw,48px);margin:0;line-height:1.09}
+.ae-row>span{font:24px Arial}
+@media(max-width:760px){.ae-cover{display:flex;flex-direction:column-reverse;gap:22px;align-items:stretch}.ae-art img{aspect-ratio:1.72}.ae-row{grid-template-columns:1fr 24px;gap:7px}.ae-row .ae-label{grid-column:1/-1}.ae-copy h1{font-size:clamp(35px,8vw,56px)}}
