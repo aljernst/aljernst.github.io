@@ -67,3 +67,5 @@ body .post h1, .ae-copy h1, .ae-row h2, .feed__title { text-wrap: balance; overf
 .ae-pages{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin-top:2rem;padding-block:1rem;border-block:1px solid #bbb4a7;font:600 clamp(12px,1.3vw,16px)/1.4 Arial,sans-serif;gap:.45rem}
 .ae-pages>*{grid-row:1}.ae-pages span{grid-column:2;color:#62584e;font-weight:400}.ae-pages a{display:flex;align-items:center;min-height:44px;color:#ab3519;text-decoration:none}.ae-pages a:hover{text-decoration:underline}.ae-pages [rel=prev]{grid-column:1;justify-self:start}.ae-pages [rel=next]{grid-column:3;justify-self:end;text-align:right}
 .content__nav-inner>div{min-width:0}.content__nav-link>div{overflow-wrap:anywhere}.content__nav-link span{color:#ab3519;letter-spacing:.07em;text-transform:uppercase;font:bold 12px/1.5 Arial,sans-serif}
+.ae-row .ae-published{display:block;margin-top:3px;color:#625b50;font:400 13px/1.45 Arial,sans-serif;letter-spacing:.025em;text-transform:none;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:760px){.ae-row .ae-published{display:none}}
