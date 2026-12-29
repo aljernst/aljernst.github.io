@@ -50,3 +50,15 @@ body .content__entry{font:clamp(19px,1.55vw,23px)/1.58 Georgia,serif}
 .ae-preview{grid-column:2/3;padding-top:14px;max-width:58ch;overflow-wrap:anywhere;color:#423c34}
 .ae-preview,.ae-preview p{font:normal clamp(17px,1.4vw,22px)/1.48 Georgia,serif;margin:0}
 @media(max-width:760px){.ae-list .ae-row{grid-template-columns:minmax(0,1fr) 72px;row-gap:6px}.ae-preview{grid-column:1/-1}}
+
+@media (min-width: 881px) {
+  .post .ae-spread { display: flow-root; max-width: 58rem; }
+  .post .ae-spread .hero__image {
+    float: right;
+    width: 40%;
+    margin: 0 0 1.25rem 4%;
+  }
+  .post .ae-spread > .content__entry { max-width: none; }
+  .post .ae-spread .content__entry > :is(figure,table,pre,.gallery,.align-wide,.align-full) { clear: both; }
+}
+body .post h1, .ae-copy h1, .ae-row h2, .feed__title { text-wrap: balance; overflow-wrap: anywhere; }
