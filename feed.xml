@@ -1,14 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
-    <title>aljoscha ernst&#x27;s blog </title>
+    <title>aljoscha ernst</title>
     <link href="https://aljernst.github.io/feed.xml" rel="self" />
     <link href="https://aljernst.github.io" />
-    <updated>2026-12-29T14:34:10+01:00</updated>
+    <updated>2026-12-29T15:06:40+01:00</updated>
     <author>
         <name>aljoschaernst</name>
     </author>
     <id>https://aljernst.github.io</id>
 
+    <entry>
+        <title>Turin</title>
+        <author>
+            <name>aljoschaernst</name>
+        </author>
+        <link href="https://aljernst.github.io/turin/"/>
+        <id>https://aljernst.github.io/turin/</id>
+            <category term="Travel"/>
+            <category term="German"/>
+
+        <updated>2026-12-29T15:06:29+01:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Turin lächelt. In ihrem Zimmer passen alle Schubladen. Nach der Arbeit sitzt sie mit Freunden unter Arkaden. Sie kommt aus Bologna und fühlt sich in beiden wohl. Es sind keine zwei Welten, nicht&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Turin lächelt. In ihrem Zimmer passen alle Schubladen. Nach der Arbeit sitzt sie mit Freunden unter Arkaden. Sie kommt aus Bologna und fühlt sich in beiden wohl. Es sind keine zwei Welten, nicht wirklich. Sie schließt die Tür für einen Moment und es ist Nacht und sie ist da wo alle sind auf warmen Pflaster. Ein, zwei, drei Birra. Sie lächelt weil sie es kann. Sie spricht mit ihrem Freund über das Meer und er sagt er will nicht Flixbus fahren. Sie hat kein Geld für den Zug, auch wenn sie es hat und sie lächelt wenn er sagt könnten laufen. Sie sagt fliegen und sie lächelt mit schönen dunklen Augen. Sie darf das, denn Turin ist wirklich schön. Mitte Ende 20 geht sie zur Uni und in Kaffee's und lebt in einer sauberen Stadt, so wie ich. Wen sie liebt, was sie studiert, und wen sie wählt ist ihre Sache sagt sie zu ihrer Mutter, danach sprechen sie nicht mehr. Nett sein kostet sie nicht viel, aber ehrlich sein umso mehr. Turin ist viel hier und da in den Wäldern mit Freunden und in Betten mit Fremden. Sie lacht mit ihrem Freund Milan, den sie nie gesehen hat und sie fahren ans Meer. </p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Everything happens for a reason but I don&#x27;t need to know it</title>
         <author>
@@ -24,13 +46,13 @@
             <summary type="html">
                 <![CDATA[
                         <img src="https://aljernst.github.io/media/posts/22/PXL_20261111_141801761.MP.jpg" alt="" />
-                    Another one of the 365 sunny days in Cambodia. It's my second last full day. It would have been another month. But I decided to fly back for Christmas. The decision thinks in.
+                    Another one of the 365 sunny days in Cambodia. It's my second last full day. It would have been another month. But I decided to fly back for Christmas. The decision sinks in.
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
                     <p><img src="https://aljernst.github.io/media/posts/22/PXL_20261111_141801761.MP.jpg" class="type:primaryImage" alt="" /></p>
-                <p>Another one of the 365 sunny days in Cambodia. It's my second last full day. It would have been another month. But I decided to fly back for Christmas. The decision thinks in. Of course I doubt it. What if this last month were the revelation. The pinnacle in my journey of self discovery. One day in two weeks I'd wake up and make myself a coffee as every day. But things would be different. Some godlike particle had found me and filled this last quant in my quest of looking for answers. And I'd have this Thanos moment on the 8th floor, outside of my apartment next to the Thoum Thum Pung market. Peace at last. Maybe.</p>
+                <p>Another one of the 365 sunny days in Cambodia. It's my second last full day. It would have been another month. But I decided to fly back for Christmas. The decision sinks in. Of course I doubt it. What if this last month were the revelation. The pinnacle in my journey of self discovery. One day in two weeks I'd wake up and make myself a coffee as every day. But things would be different. Some godlike particle had found me and filled this last quant in my quest of looking for answers. And I'd have this Thanos moment on the 8th floor, outside of my apartment next to the Thoum Thum Pung market. Peace at last. Maybe.</p>
 <p>There is something that I have learnt about myself here. And I believe it is not to be underestimated. For good and for bad, in my head I have always tried to think of an outcome that I could direct myself towards. This summer I read this book about self improvment and it told me to visualize the best possible outcome for everything. Even if I cannot sleep, I should tell myself that this is the chance to prove to myself that I can perform outstandingly good and get what you want even though I am dead tired. And it kind of worked. But there is something this advice fails to acknowledge and I have figured it out the hard way. What you want and what you need are two different things.</p>
 <p>What you need is often the opposite of what you want. Maybe we stick with the example of the sleep deprived high performer. What she wants is to get the job done and get a little bit closer to her ambitious finishing line. What she needs is get a good 8 hour sleep. Of course it gets a bit more complicated at times.</p>
 <p>I think I understood the difference between what wanting and needing means a bit better. They are closely connected but literally between the two terms stands a whole world. Our own one. What I need always comes with an own estimation of abundance concerning things fundamental to my existence. Food, community, safety and so on. This is surely rooted in our childhood experiences. What you want is how you learned until the present day to answer to your needs. If you want to be successfull maybe this is your way of gathering your need for community and recognition. If you want to be powerful, maybe you have a need to be on top before you are being dominated as in the past. I am not saying everything is always led by a driving force of a feeling of over and underabundance. But I think that there is a good reason things are as they are and as they were.</p>
@@ -285,28 +307,6 @@
 <p>In my head I was set for war, knew quite well what it's for and I'd know what he'd said. "Man I'm getting quite late, can't miss another date, it was lots of my mates, don't think I don't regret."</p>
 <p>So he's very right it was lots of his mates and there's quite a lot who regret and I saw he's quite late a small girl stuck her fingers through the wholes of a gate.</p>
 <p>Next corner preschool should be light. So I turned and went right, crossed some monsters on break, kicked a stone, and went on to search for monsters at home.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Klappohren</title>
-        <author>
-            <name>aljoschaernst</name>
-        </author>
-        <link href="https://aljernst.github.io/klappohren/"/>
-        <id>https://aljernst.github.io/klappohren/</id>
-            <category term="Poetry"/>
-            <category term="German"/>
-
-        <updated>2026-11-18T07:27:11+01:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Wo man nicht ist, nichts hört, da ist man doch auch oder? Dafür bräuchte man Klappohren. Verlängerbare Instrumente, nach vorne, nach hinten. Nach Gestern und Sonntag Abend. Wenn man spricht, spricht man über&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>Wo man nicht ist, nichts hört, da ist man doch auch oder? Dafür bräuchte man Klappohren. Verlängerbare Instrumente, nach vorne, nach hinten. Nach Gestern und Sonntag Abend. Wenn man spricht, spricht man über Menschen. Namen fallen aus dem Kopf ins Gras und Worte ziehen sie wieder hoch auf Augenhöhe. Worte von anderen fallen in unsere Richtung und andersrum. Wenn unsere Worte nachklingen, sind wir nicht da, nur ein Echo. Das lässt sich aus der eigenen Gewohnheit, die Worte anderer lauten zu lassen, schließen. Mehr noch, wir werden zu Geschichten, späten Grinsen in Mundwinkeln und kleinen großen Rätseln in der Rekapitulation unserer Existenz. Permanent geschieht unser Nachruf und nur selten trägt der Wind ihn zu uns. Wir sind die Geister in den Spukschlössern der anderen und die eine Weisheit, Dummheit, Frechheit, Achtsamkeit oder Achtlosigkeit sorglich oder hastig gesät. Mit Klappohren könnten wirs wissen ohne Klappohren ahnen.</p>
             ]]>
         </content>
     </entry>
