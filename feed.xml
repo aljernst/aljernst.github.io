@@ -3,12 +3,41 @@
     <title>aljoscha ernst</title>
     <link href="https://aljoschaernst.com/feed.xml" rel="self" />
     <link href="https://aljoschaernst.com" />
-    <updated>2026-12-30T18:37:12+01:00</updated>
+    <updated>2026-12-31T13:08:59+01:00</updated>
     <author>
         <name>Aljoscha Ernst</name>
     </author>
     <id>https://aljoschaernst.com</id>
 
+    <entry>
+        <title>Schauspiel</title>
+        <author>
+            <name>Aljoscha Ernst</name>
+        </author>
+        <link href="https://aljoschaernst.com/schauspiel/"/>
+        <id>https://aljoschaernst.com/schauspiel/</id>
+        <media:content url="https://aljoschaernst.com/media/posts/29/received_1843114972688013.jpeg" medium="image" />
+            <category term="German"/>
+            <category term="Essay"/>
+
+        <updated>2026-12-31T13:08:43+01:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://aljoschaernst.com/media/posts/29/received_1843114972688013.jpeg" alt="" />
+                    In einem Schauspiel gibt es zumeist einen Protagonisten. Der kämpft dann meistens für etwas oder gegen etwas. Oder gegen sich. Der Held ist tragisch und wirft mit Rosen während er Steinen ausweicht. Dann&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://aljoschaernst.com/media/posts/29/received_1843114972688013.jpeg" class="type:primaryImage" alt="" /></p>
+                <p>In einem Schauspiel gibt es zumeist einen Protagonisten. Der kämpft dann meistens für etwas oder gegen etwas. Oder gegen sich. Der Held ist tragisch und wirft mit Rosen während er Steinen ausweicht. Dann findet er durch Tugend und Mut oder Liebe und Glück seine Bestimmung. Die anderen schauen zu. </p>
+<p>Im Schauspiel gibt es einen Helden. Er ist verstanden und ihm gegenüber steht das Unverstehbare. Er ist so sichtbar, dass er uns selbst für einen Augenblick unsichtbar werden lässt. Eine Figur, der wir nacheifern in ihrer unperfekten Perfektion. Der Liebende, die Verwitwete, der Spieler, die entkommene Geisel. Sie dringen in das echte Leben ein und machen das Schauspiel grenzenlos. </p>
+<p>Und wir wollen Helden sein. Unser eigener Klark Kent oder Christopher Supertramp. Wie Emma Watson geliebt werden. Natürlich macht uns das selbst zum Spieler, der verwitweten oder der entkommenen Geisel. In der Hoffnung auf unser Happy End werfen wir Rosen und weichen Steinen aus. Lernen Tugend und Liebe mehr als wir halten können. Sind Geiseln des Schauspiels. </p>
+<p>Dann geht das Licht an, die Bühne ist leer und der tragische Held klettert die Rosenranke runter. Senkt die Hände in die Hosentasche und geht nach Hause. Irrt Stundenlang auf der Suche nach dem Klingelschild. Irrt jahrelang, kleine Rollen, Statistenrollen, keine Rolle. Mal Emma Watson, mal Christopher Supertramp. Mal niemand. Im Schauspiel will jeder der Protagonist sein, aber keiner kennt sein Klingelschild. </p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Will I know? </title>
         <author>
@@ -296,37 +325,6 @@
 <p>of massive growth, no space to loathe,</p>
 <p>were there to be more than just a thing, circles 'round another thing.</p>
 <p>We're here for light and slow dancing and maybe chess or hangovers and sleepovers and its overs, no stop I love you's and crickets and giraffes and stadiums and basically everything but that this answer answers.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Alpine intermezzo</title>
-        <author>
-            <name>Aljoscha Ernst</name>
-        </author>
-        <link href="https://aljoschaernst.com/alpine-intermezzo/"/>
-        <id>https://aljoschaernst.com/alpine-intermezzo/</id>
-            <category term="Poetry"/>
-            <category term="English"/>
-
-        <updated>2026-11-21T04:52:26+01:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Alpine intermezzo and the tent goes click clack all through the nightshift, poles crack close caught breaking, mattress constantly deflating, own nightshift in intervals reinflating, wind keeps unforgiving blazing, all the things are&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>Alpine intermezzo and the tent goes click clack all through the nightshift,</p>
-<p>poles crack close caught breaking, mattress constantly deflating,</p>
-<p>own nightshift in intervals reinflating,</p>
-<p>wind keeps unforgiving blazing,</p>
-<p>all the things are shaking,</p>
-<p>like there was no morning. until there is morning.</p>
-<p>Rack up, stack up, get going</p>
-<p>before comes back the golem,</p>
-<p>hiding in the forest for rest,</p>
-<p>better no morning showing.</p>
             ]]>
         </content>
     </entry>

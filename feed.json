@@ -10,6 +10,23 @@
     },
     "items": [
         {
+            "id": "https://aljoschaernst.com/schauspiel/",
+            "url": "https://aljoschaernst.com/schauspiel/",
+            "title": "Schauspiel",
+            "summary": "In einem Schauspiel gibt es zumeist einen Protagonisten. Der kämpft dann meistens für etwas oder gegen etwas. Oder gegen sich. Der Held ist tragisch und wirft mit Rosen während er Steinen ausweicht. Dann&hellip;",
+            "content_html": "<p>In einem Schauspiel gibt es zumeist einen Protagonisten. Der kämpft dann meistens für etwas oder gegen etwas. Oder gegen sich. Der Held ist tragisch und wirft mit Rosen während er Steinen ausweicht. Dann findet er durch Tugend und Mut oder Liebe und Glück seine Bestimmung. Die anderen schauen zu. </p>\n<p>Im Schauspiel gibt es einen Helden. Er ist verstanden und ihm gegenüber steht das Unverstehbare. Er ist so sichtbar, dass er uns selbst für einen Augenblick unsichtbar werden lässt. Eine Figur, der wir nacheifern in ihrer unperfekten Perfektion. Der Liebende, die Verwitwete, der Spieler, die entkommene Geisel. Sie dringen in das echte Leben ein und machen das Schauspiel grenzenlos. </p>\n<p>Und wir wollen Helden sein. Unser eigener Klark Kent oder Christopher Supertramp. Wie Emma Watson geliebt werden. Natürlich macht uns das selbst zum Spieler, der verwitweten oder der entkommenen Geisel. In der Hoffnung auf unser Happy End werfen wir Rosen und weichen Steinen aus. Lernen Tugend und Liebe mehr als wir halten können. Sind Geiseln des Schauspiels. </p>\n<p>Dann geht das Licht an, die Bühne ist leer und der tragische Held klettert die Rosenranke runter. Senkt die Hände in die Hosentasche und geht nach Hause. Irrt Stundenlang auf der Suche nach dem Klingelschild. Irrt jahrelang, kleine Rollen, Statistenrollen, keine Rolle. Mal Emma Watson, mal Christopher Supertramp. Mal niemand. Im Schauspiel will jeder der Protagonist sein, aber keiner kennt sein Klingelschild. </p>\n<p> </p>",
+            "image": "https://aljoschaernst.com/media/posts/29/received_1843114972688013.jpeg",
+            "author": {
+                "name": "Aljoscha Ernst"
+            },
+            "tags": [
+                   "German",
+                   "Essay"
+            ],
+            "date_published": "2026-12-31T13:08:43+01:00",
+            "date_modified": "2026-12-31T13:08:59+01:00"
+        },
+        {
             "id": "https://aljoschaernst.com/will-i-know/",
             "url": "https://aljoschaernst.com/will-i-know/",
             "title": "Will I know? ",
@@ -155,22 +172,6 @@
             ],
             "date_published": "2026-11-21T05:20:34+01:00",
             "date_modified": "2026-12-29T14:30:51+01:00"
-        },
-        {
-            "id": "https://aljoschaernst.com/alpine-intermezzo/",
-            "url": "https://aljoschaernst.com/alpine-intermezzo/",
-            "title": "Alpine intermezzo",
-            "summary": "Alpine intermezzo and the tent goes click clack all through the nightshift, poles crack close caught breaking, mattress constantly deflating, own nightshift in intervals reinflating, wind keeps unforgiving blazing, all the things are&hellip;",
-            "content_html": "<p>Alpine intermezzo and the tent goes click clack all through the nightshift,</p>\n<p>poles crack close caught breaking, mattress constantly deflating,</p>\n<p>own nightshift in intervals reinflating,</p>\n<p>wind keeps unforgiving blazing,</p>\n<p>all the things are shaking,</p>\n<p>like there was no morning. until there is morning.</p>\n<p>Rack up, stack up, get going</p>\n<p>before comes back the golem,</p>\n<p>hiding in the forest for rest,</p>\n<p>better no morning showing.</p>",
-            "author": {
-                "name": "Aljoscha Ernst"
-            },
-            "tags": [
-                   "Poetry",
-                   "English"
-            ],
-            "date_published": "2026-11-21T04:52:26+01:00",
-            "date_modified": "2026-12-29T14:31:31+01:00"
         }
     ]
 }
